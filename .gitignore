@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+npm-debug.log*
+
+# Build output
+dist/
+src-tauri/target/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Rust
+*.pyc
+__pycache__/
+
+# Development artifacts (generated automatically by tauri icon)
+src-tauri/icons/*.png
+src-tauri/icons/icon.ico
+src-tauri/icons/icon.icns
+!src-tauri/icons/icon.svg
