@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USERNAME/keyvault/main/assets/banner-dark.svg">
-  <img src="https://raw.githubusercontent.com/USERNAME/keyvault/main/assets/banner-light.svg" alt="KeyVault" width="100%">
-</picture>
-
 <div align="center">
   <h3>🔑 本地优先 · 强加密 · 跨平台密码管理器</h3>
   <p>基于 Rust + Tauri v2 构建，你的密码，完全由你掌控。</p>
@@ -42,9 +37,7 @@
 | 解锁界面 | 密码列表 | 密码详情 |
 |:---:|:---:|:---:|
 | 主密码认证解锁文件 | 搜索、标签筛选、快速浏览 | 查看/复制密码、编辑、删除 |
-| *待添加截图* | *待添加截图* | *待添加截图* |
-
-> 💡 截图建议：使用 `src-tauri/icons/icon.svg` 作为应用图标，截图后放入 `assets/` 目录更新上方预览。
+| *待添加* | *待添加* | *待添加* |
 
 ## 🚀 快速开始
 
@@ -61,7 +54,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/YOUR_USERNAME/keyvault.git
+git clone https://github.com/Climate7/keyvault.git
 cd keyvault
 
 # 安装前端依赖

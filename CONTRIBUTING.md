@@ -10,7 +10,7 @@
 
 ### 报告 Bug
 
-1. 在 [Issues](https://github.com/YOUR_USERNAME/keyvault/issues) 搜索是否已有相同报告
+1. 在 [Issues](https://github.com/Climate7/keyvault/issues) 搜索是否已有相同报告
 2. 如无，创建新 Issue，说明：
    - 操作系统版本
    - 复现步骤
